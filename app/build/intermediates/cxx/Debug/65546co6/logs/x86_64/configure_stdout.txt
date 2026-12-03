@@ -1,0 +1,12 @@
+-- The CXX compiler identification is Clang 18.0.2
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenMP_CXX: -fopenmp=libomp  
+-- Found OpenMP: TRUE   
+-- Found OpenCV: C:/Projects/OpenCVMobile/opencv-mobile-4.14.0-android (found version "4.14.0") found components: core imgproc 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/x86_64

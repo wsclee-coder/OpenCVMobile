@@ -1,0 +1,3 @@
+C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/x86_64/CMakeFiles/nativebw.dir
+C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/x86_64/CMakeFiles/edit_cache.dir
+C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/x86_64/CMakeFiles/rebuild_cache.dir

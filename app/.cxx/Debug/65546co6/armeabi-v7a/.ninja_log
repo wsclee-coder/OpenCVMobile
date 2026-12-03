@@ -1,0 +1,5 @@
+# ninja log v5
+49	161	8179048032446314	CMakeFiles/nativebw.dir/openmp-shim.cpp.o	f791b4bae5a7cf49
+24	228	8179048033139755	CMakeFiles/nativebw.dir/libcxx-hash-shim.cpp.o	71f36e3f0ecf8759
+3	1881	8179048049482335	CMakeFiles/nativebw.dir/native-bw.cpp.o	4d7f90aebbe41404
+1886	2295	8179048053365946	C:/Projects/OpenCVMobile/app/build/intermediates/cxx/Debug/65546co6/obj/armeabi-v7a/libnativebw.so	7f155bebc3943b65

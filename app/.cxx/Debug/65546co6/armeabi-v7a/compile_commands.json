@@ -1,0 +1,17 @@
+[
+{
+  "directory": "C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/armeabi-v7a",
+  "command": "C:\\Android\\Sdk\\ndk\\27.1.12297006\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dnativebw_EXPORTS -isystem C:/Projects/OpenCVMobile/opencv-mobile-4.14.0-android/sdk/native/jni/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\nativebw.dir\\native-bw.cpp.o -c C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\native-bw.cpp",
+  "file": "C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\native-bw.cpp"
+},
+{
+  "directory": "C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/armeabi-v7a",
+  "command": "C:\\Android\\Sdk\\ndk\\27.1.12297006\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dnativebw_EXPORTS -isystem C:/Projects/OpenCVMobile/opencv-mobile-4.14.0-android/sdk/native/jni/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\nativebw.dir\\libcxx-hash-shim.cpp.o -c C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\libcxx-hash-shim.cpp",
+  "file": "C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\libcxx-hash-shim.cpp"
+},
+{
+  "directory": "C:/Projects/OpenCVMobile/app/.cxx/Debug/65546co6/armeabi-v7a",
+  "command": "C:\\Android\\Sdk\\ndk\\27.1.12297006\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Android/Sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dnativebw_EXPORTS -isystem C:/Projects/OpenCVMobile/opencv-mobile-4.14.0-android/sdk/native/jni/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -o CMakeFiles\\nativebw.dir\\openmp-shim.cpp.o -c C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\openmp-shim.cpp",
+  "file": "C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\openmp-shim.cpp"
+}
+]

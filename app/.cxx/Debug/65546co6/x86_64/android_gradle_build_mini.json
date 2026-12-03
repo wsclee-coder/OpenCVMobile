@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "C:\\Projects\\OpenCVMobile\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Projects\\OpenCVMobile\\app\\.cxx\\Debug\\65546co6\\x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Projects\\OpenCVMobile\\app\\.cxx\\Debug\\65546co6\\x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "nativebw::@6890427a1f51a3e7e1df": {
+      "artifactName": "nativebw",
+      "abi": "x86_64",
+      "output": "C:\\Projects\\OpenCVMobile\\app\\build\\intermediates\\cxx\\Debug\\65546co6\\obj\\x86_64\\libnativebw.so",
+      "runtimeFiles": []
+    }
+  }
+}
